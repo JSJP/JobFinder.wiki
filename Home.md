@@ -1,3 +1,3 @@
-# <b>*Welcome to the JSJP wiki!*</b>
+# <b>*欢迎来到JSJP的找工作群组*</b>
 
-This is a wiki to record the whole process of finding a new job in Computer Science area.
+我们的目标是给所有计算机行业的找工作的人群提供学些和交流的机会和平台。
